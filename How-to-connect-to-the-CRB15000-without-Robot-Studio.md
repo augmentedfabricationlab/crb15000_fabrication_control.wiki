@@ -1,6 +1,8 @@
-* Turn on the robot by pressing the power button on the controller. The FlexPendant should light up. Connect the controller to the computer through the MGMT port.
+* Turn on the robot by pressing the power button on the controller. The FlexPendant should light up. 
 
-* Make sure the IP address of your connected network is ...
+* Connect the controller to the computer through the MGMT port.
+
+* On your computer make sure the IP address of your connected network is ...
 
 * Go to VS code and start the docker containers by:
   * __Running Docker images__: Run the docker image for the robot control [`docker/ros-systems/virtual_controller/docker-compose.yml`](docker/ros-systems/virtual_controller/docker-compose.yml) via 
