@@ -1,0 +1,1 @@
+How to connect to the CRB15000 without RobotStudio
