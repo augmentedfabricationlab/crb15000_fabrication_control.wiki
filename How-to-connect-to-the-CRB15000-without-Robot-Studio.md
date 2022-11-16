@@ -10,7 +10,7 @@
     * type `docker-compose up -d` in the Terminal (cd to folder) to start it.
     * when ending, don't forget to stop the image via `docker-compose down -d`
 
-* In Rhino open the file .3dm and .gh. Make sure to load the robot model.
+* In Rhino open the file [crb15000_env.3dm](https://github.com/augmentedfabricationlab/crb15000_fabrication_control/blob/main/rhino/crb15000_env.3dm) and [crb15000_control.ghx](https://github.com/augmentedfabricationlab/crb15000_fabrication_control/blob/main/rhino/crb15000_control.ghx). Make sure to load the robot model.
 
 * On the FlexPendant go to "Operate". While holding the **enabling button** on the side of the FlexPendant, press and hold the play button. "Connected." message should appear.
 
