@@ -18,4 +18,4 @@
 
 Congrats, now you are connected to the ABB GoFa!
 
-* Don't forget that you can always stop the robot with the emergency stop button on the FlexPendant!
+P.S. Don't forget that you can always stop the robot with the emergency stop button on the FlexPendant!
